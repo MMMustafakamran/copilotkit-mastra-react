@@ -34,6 +34,7 @@
    "status": "✅",
    "findings": [],
    "notes": [
+    "Note: the provider's agent=\"myAgent\" crashes (agent not found, known agents: my-agent); needs the agent id.",
     "Note: needs a CopilotKit Intelligence key (CPK_INTELLIGENCE_API_KEY)."
    ],
    "probed": false,
