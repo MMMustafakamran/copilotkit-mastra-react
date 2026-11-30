@@ -6,7 +6,7 @@ import { CopilotChat } from "@copilotkit/react-core/v2";
 export default function Page() { // ADDED: route export around the doc's JSX
   return (
     <CopilotChat
-      agentId="myAgent" // CHANGED: the doc's placeholder "my-agent" -> the quickstart agent
+      agentId="my-agent"
       attachments={{ enabled: true }}
     />
   );

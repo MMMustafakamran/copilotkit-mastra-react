@@ -21,7 +21,7 @@ if (!agent) throw new Error("getLocalAgent returned null for threadsAgent");
 const runtime = new CopilotRuntime({
   agents: {
     default: agent,
-    myAgent: agent, // CHANGED: also under the quickstart agent id; the root layout's <CopilotKit agent="myAgent"> wraps this page
+    "my-agent": agent, // CHANGED: also under the quickstart agent id; the root layout's <CopilotKit agent="my-agent"> wraps this page
   },
   intelligence: new CopilotKitIntelligence({
     apiKey: process.env.CPK_INTELLIGENCE_API_KEY!,

@@ -14,8 +14,8 @@ function LastMessage({ agentId }: { agentId: string }) {
 export default function Page() {
   return (
     <main style={{ padding: 24 }}>
-      <AgentTrigger agentId="myAgent" /> {/* CHANGED: agentId = the quickstart agent */}
-      <LastMessage agentId="myAgent" />
+      <AgentTrigger agentId="my-agent" /> {/* CHANGED: agentId = the quickstart agent (its id, FINDINGS.md #29) */}
+      <LastMessage agentId="my-agent" />
     </main>
   );
 }
