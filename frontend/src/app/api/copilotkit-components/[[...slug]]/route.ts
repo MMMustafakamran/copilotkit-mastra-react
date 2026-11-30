@@ -22,7 +22,7 @@ if (!agent) {
 }
 
 const runtime = new CopilotRuntime({
-  agents: { default: agent },
+  agents: { default: agent, "my-agent": agent }, // CHANGED: also under the quickstart agent id; the root layout's <CopilotKit agent="my-agent"> wraps these pages
   runner: new InMemoryAgentRunner(),
 });
 
