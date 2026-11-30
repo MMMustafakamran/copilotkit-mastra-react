@@ -1,0 +1,326 @@
+{
+ "root": "mastra",
+ "savedAt": "2026-11-30",
+ "pages": {
+  "/mastra/frontend-tools": [
+   "/mastra/generative-ui",
+   "/mastra/human-in-the-loop",
+   "/mastra/inspector"
+  ],
+  "/mastra/telemetry": [],
+  "/mastra/webmcp": [
+   "/mastra/frontend-tools"
+  ],
+  "/mastra/quickstart": [
+   "/mastra/backend/copilot-runtime",
+   "/mastra/frontend-tools",
+   "/mastra/generative-ui/tool-rendering",
+   "/mastra/human-in-the-loop",
+   "/mastra/inspector",
+   "/mastra/intelligence/quickstart"
+  ],
+  "/mastra/build-with-agents": [],
+  "/mastra/multi-agent/subagents": [
+   "/mastra/shared-state",
+   "/mastra/shared-state/streaming"
+  ],
+  "/mastra/multimodal-attachments": [],
+  "/mastra/prebuilt-components/chat": [
+   "/mastra/custom-look-and-feel/css",
+   "/mastra/custom-look-and-feel/headless-ui",
+   "/mastra/custom-look-and-feel/slots",
+   "/mastra/headless-threads",
+   "/mastra/migrate/v2",
+   "/mastra/prebuilt-components/copilot-threads-drawer",
+   "/mastra/prebuilt-components/popup",
+   "/mastra/prebuilt-components/sidebar"
+  ],
+  "/mastra/prebuilt-components/popup": [
+   "/mastra/custom-look-and-feel/slots",
+   "/mastra/migrate/v2",
+   "/mastra/prebuilt-components/chat",
+   "/mastra/prebuilt-components/chat-controls",
+   "/mastra/prebuilt-components/sidebar"
+  ],
+  "/mastra/prebuilt-components/sidebar": [
+   "/mastra/custom-look-and-feel/slots",
+   "/mastra/migrate/v2",
+   "/mastra/prebuilt-components/chat",
+   "/mastra/prebuilt-components/chat-controls",
+   "/mastra/prebuilt-components/copilot-threads-drawer",
+   "/mastra/prebuilt-components/popup"
+  ],
+  "/mastra/community-frameworks": [],
+  "/mastra/prebuilt-components/chat-controls": [
+   "/mastra/intelligence/capture-interactions"
+  ],
+  "/mastra/custom-look-and-feel/slots": [
+   "/mastra/custom-look-and-feel/markdown",
+   "/mastra/generative-ui/tool-rendering"
+  ],
+  "/mastra/custom-look-and-feel/css": [
+   "/mastra/custom-look-and-feel/headless-ui",
+   "/mastra/custom-look-and-feel/slots"
+  ],
+  "/mastra/custom-look-and-feel/headless-ui": [
+   "/mastra/custom-look-and-feel/slots",
+   "/mastra/programmatic-control"
+  ],
+  "/mastra/custom-look-and-feel/markdown": [
+   "/mastra/custom-look-and-feel/slots",
+   "/mastra/generative-ui/tool-rendering"
+  ],
+  "/mastra/voice": [
+   "/mastra/multimodal-attachments"
+  ],
+  "/mastra/generative-ui/reasoning": [
+   "/mastra/custom-look-and-feel/reasoning-messages"
+  ],
+  "/mastra/prebuilt-components/copilot-threads-drawer": [
+   "/mastra/AG-UI-Streams",
+   "/mastra/headless-threads",
+   "/mastra/prebuilt-components/chat",
+   "/mastra/threads-lifecycle"
+  ],
+  "/mastra/custom-look-and-feel/reasoning-messages": [],
+  "/mastra/headless-threads": [
+   "/mastra/intelligence/quickstart",
+   "/mastra/intelligence/self-hosting",
+   "/mastra/intelligence/threads-explained",
+   "/mastra/prebuilt-components/copilot-threads-drawer",
+   "/mastra/threads-import",
+   "/mastra/threads-lifecycle"
+  ],
+  "/mastra/generative-ui/tool-based": [
+   "/mastra/custom-look-and-feel/headless-ui",
+   "/mastra/generative-ui/tool-rendering",
+   "/mastra/human-in-the-loop"
+  ],
+  "/mastra/generative-ui/state-rendering": [
+   "/mastra/shared-state",
+   "/mastra/shared-state/streaming"
+  ],
+  "/mastra/generative-ui/tool-rendering": [],
+  "/mastra/generative-ui/components/surfaces": [
+   "/mastra/generative-ui/components",
+   "/mastra/generative-ui/components/catalogs"
+  ],
+  "/mastra/generative-ui/components": [
+   "/mastra/generative-ui/components/catalogs",
+   "/mastra/generative-ui/components/from-a2ui",
+   "/mastra/generative-ui/components/markdown-mode",
+   "/mastra/generative-ui/components/standard-catalog",
+   "/mastra/generative-ui/components/state-and-actions",
+   "/mastra/generative-ui/components/surfaces",
+   "/mastra/generative-ui/components/theming",
+   "/mastra/generative-ui/components/transports",
+   "/mastra/inspector"
+  ],
+  "/mastra/generative-ui/components/state-and-actions": [
+   "/mastra/generative-ui/components/catalogs"
+  ],
+  "/mastra/generative-ui/components/catalogs": [
+   "/mastra/generative-ui/components",
+   "/mastra/generative-ui/components/standard-catalog",
+   "/mastra/generative-ui/components/state-and-actions"
+  ],
+  "/mastra/generative-ui/components/theming": [],
+  "/mastra/generative-ui/components/standard-catalog": [
+   "/mastra/generative-ui/components/catalogs",
+   "/mastra/generative-ui/components/standard-catalog/audio-player",
+   "/mastra/generative-ui/components/standard-catalog/badge",
+   "/mastra/generative-ui/components/standard-catalog/blockquote",
+   "/mastra/generative-ui/components/standard-catalog/bold",
+   "/mastra/generative-ui/components/standard-catalog/box",
+   "/mastra/generative-ui/components/standard-catalog/button",
+   "/mastra/generative-ui/components/standard-catalog/caption",
+   "/mastra/generative-ui/components/standard-catalog/card",
+   "/mastra/generative-ui/components/standard-catalog/carousel",
+   "/mastra/generative-ui/components/standard-catalog/chart",
+   "/mastra/generative-ui/components/standard-catalog/check-box",
+   "/mastra/generative-ui/components/standard-catalog/choice-picker",
+   "/mastra/generative-ui/components/standard-catalog/citation",
+   "/mastra/generative-ui/components/standard-catalog/code",
+   "/mastra/generative-ui/components/standard-catalog/column",
+   "/mastra/generative-ui/components/standard-catalog/date-time-input",
+   "/mastra/generative-ui/components/standard-catalog/divider",
+   "/mastra/generative-ui/components/standard-catalog/entity-card",
+   "/mastra/generative-ui/components/standard-catalog/favicon",
+   "/mastra/generative-ui/components/standard-catalog/flashcard-flip",
+   "/mastra/generative-ui/components/standard-catalog/flow",
+   "/mastra/generative-ui/components/standard-catalog/follow-up",
+   "/mastra/generative-ui/components/standard-catalog/form",
+   "/mastra/generative-ui/components/standard-catalog/grid",
+   "/mastra/generative-ui/components/standard-catalog/html-view",
+   "/mastra/generative-ui/components/standard-catalog/icon",
+   "/mastra/generative-ui/components/standard-catalog/image",
+   "/mastra/generative-ui/components/standard-catalog/image-grid",
+   "/mastra/generative-ui/components/standard-catalog/italic",
+   "/mastra/generative-ui/components/standard-catalog/label",
+   "/mastra/generative-ui/components/standard-catalog/link",
+   "/mastra/generative-ui/components/standard-catalog/link-card",
+   "/mastra/generative-ui/components/standard-catalog/list",
+   "/mastra/generative-ui/components/standard-catalog/map",
+   "/mastra/generative-ui/components/standard-catalog/markdown",
+   "/mastra/generative-ui/components/standard-catalog/math",
+   "/mastra/generative-ui/components/standard-catalog/modal",
+   "/mastra/generative-ui/components/standard-catalog/popover",
+   "/mastra/generative-ui/components/standard-catalog/pressable",
+   "/mastra/generative-ui/components/standard-catalog/pulse-indicator",
+   "/mastra/generative-ui/components/standard-catalog/radio",
+   "/mastra/generative-ui/components/standard-catalog/radio-group",
+   "/mastra/generative-ui/components/standard-catalog/row",
+   "/mastra/generative-ui/components/standard-catalog/segmented-control",
+   "/mastra/generative-ui/components/standard-catalog/select",
+   "/mastra/generative-ui/components/standard-catalog/shimmer-text",
+   "/mastra/generative-ui/components/standard-catalog/slider",
+   "/mastra/generative-ui/components/standard-catalog/spacer",
+   "/mastra/generative-ui/components/standard-catalog/strikethrough",
+   "/mastra/generative-ui/components/standard-catalog/svg",
+   "/mastra/generative-ui/components/standard-catalog/table",
+   "/mastra/generative-ui/components/standard-catalog/tabs",
+   "/mastra/generative-ui/components/standard-catalog/text",
+   "/mastra/generative-ui/components/standard-catalog/text-area",
+   "/mastra/generative-ui/components/standard-catalog/text-field",
+   "/mastra/generative-ui/components/standard-catalog/title",
+   "/mastra/generative-ui/components/standard-catalog/tooltip",
+   "/mastra/generative-ui/components/standard-catalog/underline",
+   "/mastra/generative-ui/components/standard-catalog/video",
+   "/mastra/generative-ui/components/theming"
+  ],
+  "/mastra/generative-ui/components/transports": [
+   "/mastra/generative-ui/components/markdown-mode",
+   "/mastra/generative-ui/components/standard-catalog"
+  ],
+  "/mastra/generative-ui/components/markdown-mode": [
+   "/mastra/generative-ui/components/state-and-actions",
+   "/mastra/generative-ui/components/surfaces",
+   "/mastra/generative-ui/components/transports"
+  ],
+  "/mastra/generative-ui/a2ui": [
+   "/mastra/generative-ui/a2ui/dynamic-schema",
+   "/mastra/generative-ui/a2ui/fixed-schema",
+   "/mastra/generative-ui/a2ui/styling",
+   "/mastra/generative-ui/components"
+  ],
+  "/mastra/generative-ui/hashbrown": [
+   "/mastra/generative-ui/json-render"
+  ],
+  "/mastra/generative-ui/components/from-a2ui": [
+   "/mastra/generative-ui/components/catalogs",
+   "/mastra/generative-ui/components/markdown-mode",
+   "/mastra/generative-ui/components/standard-catalog",
+   "/mastra/generative-ui/components/state-and-actions",
+   "/mastra/generative-ui/components/surfaces"
+  ],
+  "/mastra/generative-ui/json-render": [
+   "/mastra/generative-ui/hashbrown"
+  ],
+  "/mastra/generative-ui/a2ui/dynamic-schema": [
+   "/mastra/backend/copilot-runtime",
+   "/mastra/generative-ui/a2ui/fixed-schema"
+  ],
+  "/mastra/generative-ui/open-generative-ui": [
+   "/mastra/frontend-tools"
+  ],
+  "/mastra/generative-ui/a2ui/fixed-schema": [
+   "/mastra/generative-ui/a2ui/advanced",
+   "/mastra/generative-ui/a2ui/dynamic-schema"
+  ],
+  "/mastra/generative-ui/mcp-apps": [
+   "/mastra/intelligence/quickstart"
+  ],
+  "/mastra/shared-state/rendering-in-app": [
+   "/mastra/shared-state",
+   "/mastra/shared-state/agent-readonly",
+   "/mastra/shared-state/streaming"
+  ],
+  "/mastra/shared-state": [
+   "/mastra/inspector",
+   "/mastra/programmatic-control",
+   "/mastra/shared-state/agent-readonly",
+   "/mastra/shared-state/rendering-in-app",
+   "/mastra/shared-state/streaming"
+  ],
+  "/mastra/shared-state/streaming": [
+   "/mastra/shared-state"
+  ],
+  "/mastra/shared-state/agent-readonly": [
+   "/mastra/inspector",
+   "/mastra/shared-state",
+   "/mastra/shared-state/streaming"
+  ],
+  "/mastra/human-in-the-loop": [
+   "/mastra/human-in-the-loop/headless",
+   "/mastra/human-in-the-loop/useInterrupt",
+   "/mastra/inspector"
+  ],
+  "/mastra/human-in-the-loop/useInterrupt": [
+   "/mastra/human-in-the-loop",
+   "/mastra/human-in-the-loop/headless"
+  ],
+  "/mastra/human-in-the-loop/governed-actions": [
+   "/mastra/frontend-tools",
+   "/mastra/human-in-the-loop",
+   "/mastra/human-in-the-loop/useInterrupt"
+  ],
+  "/mastra/human-in-the-loop/headless": [
+   "/mastra/human-in-the-loop",
+   "/mastra/human-in-the-loop/useInterrupt"
+  ],
+  "/mastra/threads-import": [
+   "/mastra/headless-threads",
+   "/mastra/intelligence/quickstart",
+   "/mastra/intelligence/threads-explained",
+   "/mastra/prebuilt-components/copilot-threads-drawer"
+  ],
+  "/mastra/background-tasks": [
+   "/mastra/quickstart"
+  ],
+  "/mastra/runtime-server-adapter": [
+   "/mastra/backend/runtime-endpoints",
+   "/mastra/intelligence/quickstart"
+  ],
+  "/mastra/auth": [
+   "/mastra/backend/runtime-endpoints",
+   "/mastra/human-in-the-loop",
+   "/mastra/intelligence/quickstart",
+   "/mastra/migrate/v2",
+   "/mastra/threads-lifecycle"
+  ],
+  "/mastra/vs-code-extension": [
+   "/mastra/troubleshooting/event-inspector",
+   "/mastra/troubleshooting/hook-explorer"
+  ],
+  "/mastra/inspector": [
+   "/mastra/AG-UI-Streams",
+   "/mastra/agent-config",
+   "/mastra/agentic-protocols/ag-ui",
+   "/mastra/backend/copilot-runtime",
+   "/mastra/backend/runtime-endpoints",
+   "/mastra/frontend-tools",
+   "/mastra/generative-ui/components",
+   "/mastra/headless-threads",
+   "/mastra/intelligence/overview",
+   "/mastra/intelligence/quickstart",
+   "/mastra/learning",
+   "/mastra/quickstart",
+   "/mastra/shared-state",
+   "/mastra/shared-state/agent-readonly",
+   "/mastra/troubleshooting/debug-mode",
+   "/mastra/troubleshooting/error-debugging",
+   "/mastra/vs-code-extension"
+  ],
+  "/mastra/generative-ui/a2ui/advanced": [
+   "/mastra/generative-ui/a2ui/dynamic-schema",
+   "/mastra/generative-ui/a2ui/fixed-schema"
+  ],
+  "/mastra/programmatic-control": [
+   "/mastra/headless",
+   "/mastra/human-in-the-loop"
+  ],
+  "/mastra/generative-ui/a2ui/styling": [
+   "/mastra/generative-ui/components/theming"
+  ]
+ }
+}

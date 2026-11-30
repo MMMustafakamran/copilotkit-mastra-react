@@ -1,0 +1,4 @@
+/* From docs.copilotkit.ai/mastra/generative-ui/components/surfaces ("Scroll to the surface"), verbatim. */
+[data-generative-ui-surface] {
+  scroll-margin-top: 6rem;
+}

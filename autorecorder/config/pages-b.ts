@@ -1,0 +1,195 @@
+/**
+ * Group B pages (Generative UI) of docs.copilotkit.ai/mastra (React).
+ * Pages with a showcase demo record that demo (/demos/<id>); pages without one record their own route under
+ * generative-ui/. Mastra runs in-process in the frontend (src/mastra/); the agents built for these pages are in
+ * src/mastra/harness-b.ts. The Components and surfaces pages share /api/copilotkit-components (Mastra stand-in agent).
+ * JSON Render and Hashbrown are not listed: both pages say "Not available for Mastra yet".
+ */
+export const PAGES_B = [
+  {
+    id: 'tool-based', name: 'Generative UI - Components as Tools', videoName: 'ComponentsAsTools',
+    docPath: 'generative-ui/tool-based', route: 'demos/gen-ui-tool-based',
+    ideFile: 'frontend/src/app/demos/gen-ui-tool-based/page.tsx', startLine: 13, endLine: 31,
+    extraTabs: [
+      { filePath: 'frontend/src/mastra/harness-b/chart-agent.ts', startLine: 1, endLine: 22 },
+      { filePath: 'frontend/src/app/demos/gen-ui-tool-based/bar-chart.tsx', startLine: 13, endLine: 24 },
+    ],
+    prompt: 'Show me a bar chart of quarterly sales: Q1 120, Q2 150, Q3 90, Q4 180.',
+  },
+  {
+    id: 'tool-rendering', name: 'Generative UI - Tool Rendering (per-tool)', videoName: 'ToolRendering',
+    docPath: 'generative-ui/tool-rendering', route: 'demos/tool-rendering',
+    ideFile: 'frontend/src/app/demos/tool-rendering/page.tsx', startLine: 149, endLine: 268,
+    extraTabs: [{ filePath: 'frontend/src/mastra/tools/index.ts', startLine: 44, endLine: 92 }],
+    prompt: "What's the weather in San Francisco?",
+  },
+  {
+    id: 'tool-rendering-default', name: 'Generative UI - Tool Rendering (default catch-all)', videoName: 'ToolRenderingDefault',
+    docPath: 'generative-ui/tool-rendering', route: 'demos/tool-rendering-default-catchall',
+    ideFile: 'frontend/src/app/demos/tool-rendering-default-catchall/page.tsx', startLine: 1, endLine: 59,
+    prompt: 'Find flights from SFO to JFK.',
+  },
+  {
+    id: 'tool-rendering-custom', name: 'Generative UI - Tool Rendering (custom catch-all)', videoName: 'ToolRenderingCustom',
+    docPath: 'generative-ui/tool-rendering', route: 'demos/tool-rendering-custom-catchall',
+    ideFile: 'frontend/src/app/demos/tool-rendering-custom-catchall/page.tsx', startLine: 1, endLine: 66,
+    extraTabs: [{ filePath: 'frontend/src/app/demos/tool-rendering-custom-catchall/custom-catchall-renderer.tsx', startLine: 1, endLine: 80 }],
+    prompt: 'Roll a d20',
+  },
+  {
+    id: 'state-rendering', name: 'Generative UI - State Rendering', videoName: 'StateRendering',
+    docPath: 'generative-ui/state-rendering', route: 'demos/shared-state-streaming',
+    ideFile: 'frontend/src/app/demos/shared-state-streaming/page.tsx', startLine: 1, endLine: 43,
+    prompt: 'Write a short poem about autumn leaves.',
+    timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
+  },
+  {
+    id: 'components', name: 'Generative UI - Components and surfaces', videoName: 'Components',
+    docPath: 'generative-ui/components', route: 'generative-ui/components',
+    ideFile: 'frontend/src/app/generative-ui/components/(try-it)/providers.tsx', startLine: 1, endLine: 13,
+    extraTabs: [
+      { filePath: 'frontend/src/app/api/copilotkit-components/[[...slug]]/route.ts', startLine: 1, endLine: 32 },
+      { filePath: 'frontend/src/app/generative-ui/components/(try-it)/page.tsx', startLine: 1, endLine: 6 },
+    ],
+    prompt: 'Compare the Starter, Team, and Enterprise plans in a table',
+    timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
+  },
+  {
+    id: 'components-surfaces', name: 'Generative UI - Components: Surfaces', videoName: 'ComponentsSurfaces',
+    docPath: 'generative-ui/components/surfaces', route: 'generative-ui/components/surfaces',
+    ideFile: 'frontend/src/app/generative-ui/components/surfaces/page.tsx', startLine: 1, endLine: 40,
+    extraTabs: [{ filePath: 'frontend/src/app/generative-ui/components/surfaces/featured-products.tsx', startLine: 1, endLine: 30 }],
+    prompt: 'Show two running shoes in the featured products area: AeroRun 79 dollars image https://picsum.photos/200, Trail 59 dollars image https://picsum.photos/201. No questions.',
+    timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
+  },
+  {
+    id: 'components-catalogs', name: 'Generative UI - Components: Catalogs', videoName: 'ComponentsCatalogs',
+    docPath: 'generative-ui/components/catalogs', route: 'generative-ui/components/catalogs',
+    ideFile: 'frontend/src/app/generative-ui/components/catalogs/catalog.tsx', startLine: 1, endLine: 41,
+    extraTabs: [{ filePath: 'frontend/src/app/generative-ui/components/catalogs/page.tsx', startLine: 1, endLine: 13 }],
+    prompt: 'Show me two running shoes as product cards in a grid.',
+    timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
+  },
+  {
+    id: 'components-state-actions', name: 'Generative UI - Components: State and actions', videoName: 'ComponentsStateActions',
+    docPath: 'generative-ui/components/state-and-actions', route: 'generative-ui/components/state-and-actions',
+    ideFile: 'frontend/src/app/generative-ui/components/state-and-actions/catalog.tsx', startLine: 1, endLine: 60,
+    extraTabs: [{ filePath: 'frontend/src/app/generative-ui/components/state-and-actions/page.tsx', startLine: 1, endLine: 49 }],
+    prompt: 'Show me product cards for productId shoe-1 named Runner and productId shoe-2 named Trail.',
+    timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
+  },
+  {
+    id: 'components-standard-catalog', name: 'Generative UI - Components: Standard catalog', videoName: 'ComponentsStandardCatalog',
+    docPath: 'generative-ui/components/standard-catalog', route: 'generative-ui/components/standard-catalog',
+    ideFile: 'frontend/src/app/generative-ui/components/standard-catalog/app-ui.tsx', startLine: 1, endLine: 18,
+    extraTabs: [{ filePath: 'frontend/src/app/generative-ui/components/standard-catalog/page.tsx', startLine: 1, endLine: 14 }],
+    prompt: 'Show a table of three plans, Starter 19 dollars 3 seats, Growth 49 dollars 10 seats, Business 99 dollars 25 seats, and a bar chart of the prices. No questions.',
+    timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
+  },
+  {
+    id: 'components-theming', name: 'Generative UI - Components: Theming', videoName: 'ComponentsTheming',
+    docPath: 'generative-ui/components/theming', route: 'generative-ui/components/theming',
+    ideFile: 'frontend/src/app/generative-ui/components/theming/page.tsx', startLine: 1, endLine: 22,
+    extraTabs: [{ filePath: 'frontend/src/app/generative-ui/components/theming/layout.tsx', startLine: 1, endLine: 20 }],
+    prompt: 'Show me a card with a title, a short description and a primary button.',
+    timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
+  },
+  {
+    id: 'components-transports', name: 'Generative UI - Components: Transports', videoName: 'ComponentsTransports',
+    docPath: 'generative-ui/components/transports', route: 'generative-ui/components/transports',
+    ideFile: 'frontend/src/app/generative-ui/components/transports/page.tsx', startLine: 1, endLine: 14,
+    extraTabs: [{ filePath: 'frontend/src/app/api/copilotkit-components-transports/[[...slug]]/route.ts', startLine: 1, endLine: 29 }],
+    prompt: 'Show me a card with a seats slider and a price label.',
+    timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
+  },
+  {
+    id: 'components-markdown-mode', name: 'Generative UI - Components: Markdown mode', videoName: 'ComponentsMarkdownMode',
+    docPath: 'generative-ui/components/markdown-mode', route: 'generative-ui/components/markdown-mode',
+    ideFile: 'frontend/src/app/generative-ui/components/markdown-mode/providers.tsx', startLine: 1, endLine: 14,
+    extraTabs: [{ filePath: 'frontend/src/app/generative-ui/components/markdown-mode/page.tsx', startLine: 1, endLine: 11 }],
+    prompt: 'Show me a card with a seats slider and a price label.',
+    timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
+  },
+  {
+    id: 'components-from-a2ui', name: 'Generative UI - Components: Adopt from A2UI', videoName: 'ComponentsFromA2UI',
+    docPath: 'generative-ui/components/from-a2ui', route: 'generative-ui/components/from-a2ui',
+    ideFile: 'frontend/src/app/generative-ui/components/from-a2ui/app-ui.tsx', startLine: 1, endLine: 33,
+    extraTabs: [{ filePath: 'frontend/src/app/generative-ui/components/from-a2ui/page.tsx', startLine: 1, endLine: 14 }],
+    prompt: 'Render UI with two Airport components and an Arrow between them: SFO San Francisco, then JFK New York. No questions.',
+    timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
+  },
+  {
+    // The overview has no demo of its own; its provider snippet (a2ui={{ catalog }}) is the Fixed Schema demo's.
+    id: 'a2ui', name: 'Generative UI - A2UI', videoName: 'A2UI',
+    docPath: 'generative-ui/a2ui', route: 'demos/a2ui-fixed-schema',
+    ideFile: 'frontend/src/app/demos/a2ui-fixed-schema/page.tsx', startLine: 20, endLine: 41,
+    extraTabs: [{ filePath: 'frontend/src/app/api/copilotkit-a2ui-fixed-schema/route.ts', startLine: 35, endLine: 58 }],
+    prompt: 'Find me a flight from SFO to JFK on United for $289.',
+    timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
+  },
+  {
+    id: 'a2ui-dynamic', name: 'Generative UI - A2UI Dynamic Schema', videoName: 'A2UIDynamicSchema',
+    docPath: 'generative-ui/a2ui/dynamic-schema', route: 'demos/declarative-gen-ui',
+    ideFile: 'frontend/src/app/demos/declarative-gen-ui/page.tsx', startLine: 25, endLine: 48,
+    extraTabs: [
+      { filePath: 'frontend/src/app/demos/declarative-gen-ui/a2ui/catalog.ts', startLine: 1, endLine: 24 },
+      { filePath: 'frontend/src/app/api/copilotkit-declarative-gen-ui/route.ts', startLine: 42, endLine: 58 },
+      { filePath: 'frontend/src/mastra/harness-b/dashboard-agent.ts', startLine: 1, endLine: 23 },
+    ],
+    prompt: 'Show me my sales dashboard for this quarter',
+    timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
+  },
+  {
+    id: 'a2ui-fixed', name: 'Generative UI - A2UI Fixed Schema', videoName: 'A2UIFixedSchema',
+    docPath: 'generative-ui/a2ui/fixed-schema', route: 'demos/a2ui-fixed-schema',
+    ideFile: 'frontend/src/app/demos/a2ui-fixed-schema/page.tsx', startLine: 20, endLine: 41,
+    extraTabs: [
+      { filePath: 'frontend/src/app/demos/a2ui-fixed-schema/a2ui/catalog.ts', startLine: 1, endLine: 23 },
+      { filePath: 'frontend/src/app/api/copilotkit-a2ui-fixed-schema/route.ts', startLine: 35, endLine: 58 },
+    ],
+    prompt: 'Find me a flight from SFO to JFK on United for $289.',
+    timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
+  },
+  {
+    // In-content: linked from generative-ui/a2ui ("see Styling").
+    id: 'a2ui-styling', name: 'Generative UI - A2UI Styling', videoName: 'A2UIStyling',
+    docPath: 'generative-ui/a2ui/styling', route: 'generative-ui/a2ui/styling',
+    ideFile: 'frontend/src/app/generative-ui/a2ui/styling/theme.css', startLine: 1, endLine: 30,
+    extraTabs: [{ filePath: 'frontend/src/app/generative-ui/a2ui/styling/layout.tsx', startLine: 1, endLine: 8 }],
+    prompt: 'Find me a flight from SFO to JFK on United for $289.',
+    timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
+  },
+  {
+    // In-content: linked from generative-ui/a2ui/fixed-schema ("Advanced, Action Handlers").
+    id: 'a2ui-advanced', name: 'Generative UI - A2UI Advanced (progress renderer)', videoName: 'A2UIAdvanced',
+    docPath: 'generative-ui/a2ui/advanced', route: 'generative-ui/a2ui/advanced',
+    ideFile: 'frontend/src/app/generative-ui/a2ui/advanced/page.tsx', startLine: 1, endLine: 18,
+    extraTabs: [{ filePath: 'frontend/src/app/generative-ui/a2ui/advanced/a2ui-progress.tsx', startLine: 1, endLine: 13 }],
+    prompt: 'Show me my sales dashboard for this quarter',
+    timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
+  },
+  {
+    id: 'mcp-apps', name: 'Generative UI - MCP Apps', videoName: 'McpApps',
+    docPath: 'generative-ui/mcp-apps', route: 'demos/mcp-apps',
+    ideFile: 'frontend/src/app/api/copilotkit-mcp-apps/route.ts', startLine: 41, endLine: 69,
+    extraTabs: [{ filePath: 'frontend/src/app/demos/mcp-apps/page.tsx', startLine: 1, endLine: 40 }],
+    prompt: 'Use Excalidraw to draw a simple flowchart with three steps.',
+    timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
+  },
+  {
+    id: 'open-generative-ui', name: 'Generative UI - Open Generative UI', videoName: 'OpenGenerativeUI',
+    docPath: 'generative-ui/open-generative-ui', route: 'demos/open-gen-ui',
+    ideFile: 'frontend/src/app/demos/open-gen-ui/page.tsx', startLine: 1, endLine: 49,
+    extraTabs: [{ filePath: 'frontend/src/app/api/copilotkit-ogui/route.ts', startLine: 51, endLine: 73 }],
+    prompt: 'Make a small quicksort visualization.',
+    timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
+  },
+  {
+    id: 'open-generative-ui-advanced', name: 'Generative UI - Open Generative UI (sandbox functions)', videoName: 'OpenGenerativeUIAdvanced',
+    docPath: 'generative-ui/open-generative-ui', route: 'demos/open-gen-ui-advanced',
+    ideFile: 'frontend/src/app/demos/open-gen-ui-advanced/page.tsx', startLine: 16, endLine: 60,
+    extraTabs: [{ filePath: 'frontend/src/app/demos/open-gen-ui-advanced/sandbox-functions.ts', startLine: 1, endLine: 71 }],
+    prompt: 'Make a small calculator that adds two numbers.',
+    timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
+  },
+];

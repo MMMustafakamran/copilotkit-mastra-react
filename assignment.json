@@ -1,0 +1,1243 @@
+{
+ "framework": "Mastra",
+ "ui": "react",
+ "repo": "copilotkit-mastra-react",
+ "docBase": "https://docs.copilotkit.ai/mastra/",
+ "versions": {
+  "@copilotkit/react-core": "1.90.2",
+  "@copilotkit/runtime": "1.90.2",
+  "@ag-ui/mastra": "2.1.0",
+  "@ag-ui/client": "1.0.2",
+  "@mastra/core": "1.86.0 (backend), 1.68.0 (frontend)",
+  "mastra": "1.40.2",
+  "next": "15.5",
+  "react": "19"
+ },
+ "testedContext": {
+  "os": "Microsoft Windows 11 Pro",
+  "packageManager": "npm 11 (Node 26.7.0)"
+ },
+ "scopeNotes": [
+  "Standard catalog child pages (generative-ui/components/standard-catalog/*) are component reference pages: not tested.",
+  "build-with-agents (a coding-agent prompt) and migrate/v2 (the migration guide the prebuilt pages link to) are not feature pages: not tested."
+ ],
+ "pages": [
+  {
+   "id": "quickstart",
+   "label": "JS (React)",
+   "kind": "quickstart",
+   "group": null,
+   "groupPath": [],
+   "child": false,
+   "docPath": "quickstart",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [
+    "Note: needs a CopilotKit Intelligence key (CPK_INTELLIGENCE_API_KEY)."
+   ],
+   "probed": false,
+   "links": [
+    {
+     "clip": "MASTRA-react-01-Quickstart",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "prebuilt-chat",
+   "label": "CopilotChat",
+   "kind": "guide",
+   "group": "Prebuilt Components",
+   "groupPath": [
+    "Basics",
+    "Chat",
+    "Prebuilt Components"
+   ],
+   "child": true,
+   "docPath": "prebuilt-components/chat",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "probed": false,
+   "links": [
+    {
+     "clip": "MASTRA-react-02-PrebuiltChat",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "prebuilt-sidebar",
+   "label": "CopilotSidebar",
+   "kind": "guide",
+   "group": "Prebuilt Components",
+   "groupPath": [
+    "Basics",
+    "Chat",
+    "Prebuilt Components"
+   ],
+   "child": true,
+   "docPath": "prebuilt-components/sidebar",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "probed": false,
+   "links": [
+    {
+     "clip": "MASTRA-react-03-PrebuiltSidebar",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "prebuilt-popup",
+   "label": "CopilotPopup",
+   "kind": "guide",
+   "group": "Prebuilt Components",
+   "groupPath": [
+    "Basics",
+    "Chat",
+    "Prebuilt Components"
+   ],
+   "child": true,
+   "docPath": "prebuilt-components/popup",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "probed": false,
+   "links": [
+    {
+     "clip": "MASTRA-react-04-PrebuiltPopup",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "chat-controls",
+   "label": "Open, close, and feedback",
+   "kind": "guide",
+   "group": "Prebuilt Components",
+   "groupPath": [
+    "Basics",
+    "Chat",
+    "Prebuilt Components"
+   ],
+   "child": true,
+   "docPath": "prebuilt-components/chat-controls",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "probed": false,
+   "links": [
+    {
+     "clip": "MASTRA-react-05-ChatControls",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "programmatic-control",
+   "label": "programmatic-control",
+   "kind": "guide",
+   "group": "Other pages",
+   "groupPath": [],
+   "child": false,
+   "docPath": "programmatic-control",
+   "reachable": "in-content",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "probed": false,
+   "links": [
+    {
+     "clip": "MASTRA-react-06-ProgrammaticControl",
+     "loom": null
+    }
+   ],
+   "linkedFrom": "custom-look-and-feel/headless-ui, shared-state"
+  },
+  {
+   "id": "css",
+   "label": "CSS Customization",
+   "kind": "guide",
+   "group": "Custom Look and Feel",
+   "groupPath": [
+    "Basics",
+    "Chat",
+    "Custom Look and Feel"
+   ],
+   "child": true,
+   "docPath": "custom-look-and-feel/css",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "probed": false,
+   "links": [
+    {
+     "clip": "MASTRA-react-07-CSS",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "slots",
+   "label": "Slots (Subcomponents)",
+   "kind": "guide",
+   "group": "Custom Look and Feel",
+   "groupPath": [
+    "Basics",
+    "Chat",
+    "Custom Look and Feel"
+   ],
+   "child": true,
+   "docPath": "custom-look-and-feel/slots",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "probed": false,
+   "links": [
+    {
+     "clip": "MASTRA-react-08-Slots",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "markdown",
+   "label": "Markdown Rendering",
+   "kind": "guide",
+   "group": "Custom Look and Feel",
+   "groupPath": [
+    "Basics",
+    "Chat",
+    "Custom Look and Feel"
+   ],
+   "child": true,
+   "docPath": "custom-look-and-feel/markdown",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "probed": false,
+   "links": [
+    {
+     "clip": "MASTRA-react-09-Markdown",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "headless-ui",
+   "label": "Headless UI",
+   "kind": "guide",
+   "group": "Custom Look and Feel",
+   "groupPath": [
+    "Basics",
+    "Chat",
+    "Custom Look and Feel"
+   ],
+   "child": true,
+   "docPath": "custom-look-and-feel/headless-ui",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "probed": false,
+   "links": [
+    {
+     "clip": "MASTRA-react-10-HeadlessUI",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "reasoning-messages",
+   "label": "Reasoning Messages",
+   "kind": "guide",
+   "group": "Custom Look and Feel",
+   "groupPath": [
+    "Basics",
+    "Chat",
+    "Custom Look and Feel"
+   ],
+   "child": true,
+   "docPath": "custom-look-and-feel/reasoning-messages",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "probed": false,
+   "links": [
+    {
+     "clip": "MASTRA-react-11-ReasoningMessages",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "multimodal",
+   "label": "Multimodal Attachments",
+   "kind": "guide",
+   "group": "Chat",
+   "groupPath": [
+    "Basics",
+    "Chat"
+   ],
+   "child": true,
+   "docPath": "multimodal-attachments",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "probed": false,
+   "links": [
+    {
+     "clip": "MASTRA-react-12-Multimodal",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "voice",
+   "label": "Voice",
+   "kind": "guide",
+   "group": "Chat",
+   "groupPath": [
+    "Basics",
+    "Chat"
+   ],
+   "child": true,
+   "docPath": "voice",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "probed": false,
+   "links": [
+    {
+     "clip": "MASTRA-react-13-Voice",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "reasoning",
+   "label": "Reasoning",
+   "kind": "guide",
+   "group": "Chat",
+   "groupPath": [
+    "Basics",
+    "Chat"
+   ],
+   "child": true,
+   "docPath": "generative-ui/reasoning",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "probed": false,
+   "links": [
+    {
+     "clip": "MASTRA-react-14-Reasoning",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "threads-drawer",
+   "label": "Threads Drawer",
+   "kind": "guide",
+   "group": "Threads",
+   "groupPath": [
+    "Basics",
+    "Threads"
+   ],
+   "child": true,
+   "docPath": "prebuilt-components/copilot-threads-drawer",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [
+    "Note: needs a CopilotKit Intelligence key (CPK_INTELLIGENCE_API_KEY)."
+   ],
+   "probed": false,
+   "links": [
+    {
+     "clip": "MASTRA-react-15-ThreadsDrawer",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "headless-threads",
+   "label": "Headless Threads",
+   "kind": "guide",
+   "group": "Threads",
+   "groupPath": [
+    "Basics",
+    "Threads"
+   ],
+   "child": true,
+   "docPath": "headless-threads",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [
+    "Note: needs a CopilotKit Intelligence key (CPK_INTELLIGENCE_API_KEY)."
+   ],
+   "probed": false,
+   "links": [
+    {
+     "clip": "MASTRA-react-16-HeadlessThreads",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "frontend-tools",
+   "label": "Frontend-tools",
+   "kind": "guide",
+   "group": "Basics",
+   "groupPath": [
+    "Basics"
+   ],
+   "child": false,
+   "docPath": "frontend-tools",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "probed": false,
+   "links": [
+    {
+     "clip": "MASTRA-react-17-FrontendTools",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "tool-based",
+   "label": "Components as Tools",
+   "kind": "guide",
+   "group": "Controlled",
+   "groupPath": [
+    "Generative UI",
+    "Controlled"
+   ],
+   "child": true,
+   "docPath": "generative-ui/tool-based",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "probed": false,
+   "links": [
+    {
+     "clip": "MASTRA-react-18-ComponentsAsTools",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "tool-rendering",
+   "label": "Tool Call Rendering",
+   "kind": "guide",
+   "group": "Controlled",
+   "groupPath": [
+    "Generative UI",
+    "Controlled"
+   ],
+   "child": true,
+   "docPath": "generative-ui/tool-rendering",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "probed": false,
+   "links": [
+    {
+     "clip": "MASTRA-react-19-ToolRendering",
+     "loom": null
+    },
+    {
+     "clip": "MASTRA-react-20-ToolRenderingDefault",
+     "loom": null
+    },
+    {
+     "clip": "MASTRA-react-21-ToolRenderingCustom",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "state-rendering",
+   "label": "State Rendering",
+   "kind": "guide",
+   "group": "Controlled",
+   "groupPath": [
+    "Generative UI",
+    "Controlled"
+   ],
+   "child": true,
+   "docPath": "generative-ui/state-rendering",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "probed": false,
+   "links": [
+    {
+     "clip": "MASTRA-react-22-StateRendering",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "components",
+   "label": "Components and surfaces",
+   "kind": "guide",
+   "group": "Declarative",
+   "groupPath": [
+    "Generative UI",
+    "Declarative"
+   ],
+   "child": true,
+   "docPath": "generative-ui/components",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    1
+   ],
+   "notes": [
+    "Issue: the Mastra runtime step is a TanStack built-in agent; no Mastra way to pass the catalog guide, nothing renders."
+   ],
+   "probed": false,
+   "links": []
+  },
+  {
+   "id": "components-surfaces",
+   "label": "Surfaces",
+   "kind": "guide",
+   "group": "Components and surfaces",
+   "groupPath": [
+    "Generative UI",
+    "Declarative",
+    "Components and surfaces"
+   ],
+   "child": true,
+   "docPath": "generative-ui/components/surfaces",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    2
+   ],
+   "notes": [
+    "Issue: the Mastra agent never gets the catalog and target context, the surface stays on its fallback."
+   ],
+   "probed": false,
+   "links": []
+  },
+  {
+   "id": "components-catalogs",
+   "label": "Catalogs",
+   "kind": "guide",
+   "group": "Components and surfaces",
+   "groupPath": [
+    "Generative UI",
+    "Declarative",
+    "Components and surfaces"
+   ],
+   "child": true,
+   "docPath": "generative-ui/components/catalogs",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    3
+   ],
+   "notes": [
+    "Issue: the custom catalog never reaches the Mastra model, product cards don't render."
+   ],
+   "probed": false,
+   "links": []
+  },
+  {
+   "id": "components-standard-catalog",
+   "label": "Standard catalog",
+   "kind": "guide",
+   "group": "Components and surfaces",
+   "groupPath": [
+    "Generative UI",
+    "Declarative",
+    "Components and surfaces"
+   ],
+   "child": true,
+   "docPath": "generative-ui/components/standard-catalog",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    5
+   ],
+   "notes": [
+    "Issue: standard components don't render on Mastra, the catalog context never reaches the model."
+   ],
+   "probed": false,
+   "links": []
+  },
+  {
+   "id": "components-state-actions",
+   "label": "State and actions",
+   "kind": "guide",
+   "group": "Components and surfaces",
+   "groupPath": [
+    "Generative UI",
+    "Declarative",
+    "Components and surfaces"
+   ],
+   "child": true,
+   "docPath": "generative-ui/components/state-and-actions",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    4
+   ],
+   "notes": [
+    "Issue: cards never render on Mastra, so Add to cart can't be reached; Cart type never defined."
+   ],
+   "probed": false,
+   "links": []
+  },
+  {
+   "id": "components-theming",
+   "label": "Theming",
+   "kind": "guide",
+   "group": "Components and surfaces",
+   "groupPath": [
+    "Generative UI",
+    "Declarative",
+    "Components and surfaces"
+   ],
+   "child": true,
+   "docPath": "generative-ui/components/theming",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "probed": false,
+   "links": [
+    {
+     "clip": "MASTRA-react-28-ComponentsTheming",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "components-transports",
+   "label": "Transports",
+   "kind": "guide",
+   "group": "Components and surfaces",
+   "groupPath": [
+    "Generative UI",
+    "Declarative",
+    "Components and surfaces"
+   ],
+   "child": true,
+   "docPath": "generative-ui/components/transports",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    6
+   ],
+   "notes": [
+    "Issue: the agent must use the run's tools and context; the page gives no Mastra way."
+   ],
+   "probed": false,
+   "links": []
+  },
+  {
+   "id": "components-markdown-mode",
+   "label": "Markdown mode",
+   "kind": "guide",
+   "group": "Components and surfaces",
+   "groupPath": [
+    "Generative UI",
+    "Declarative",
+    "Components and surfaces"
+   ],
+   "child": true,
+   "docPath": "generative-ui/components/markdown-mode",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    7
+   ],
+   "notes": [
+    "Issue: the agent must put the run's context in its prompt; no Mastra code for it, plain text only."
+   ],
+   "probed": false,
+   "links": []
+  },
+  {
+   "id": "components-from-a2ui",
+   "label": "Adopt from A2UI",
+   "kind": "guide",
+   "group": "Components and surfaces",
+   "groupPath": [
+    "Generative UI",
+    "Declarative",
+    "Components and surfaces"
+   ],
+   "child": true,
+   "docPath": "generative-ui/components/from-a2ui",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    8
+   ],
+   "notes": [
+    "Issue: Airport and Arrow never defined, and the guide never reaches the Mastra model."
+   ],
+   "probed": false,
+   "links": []
+  },
+  {
+   "id": "a2ui",
+   "label": "A2UI",
+   "kind": "guide",
+   "group": "Declarative",
+   "groupPath": [
+    "Generative UI",
+    "Declarative"
+   ],
+   "child": true,
+   "docPath": "generative-ui/a2ui",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "probed": false,
+   "links": [
+    {
+     "clip": "MASTRA-react-32-A2UI",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "a2ui-dynamic",
+   "label": "Dynamic Schema A2UI",
+   "kind": "guide",
+   "group": "A2UI",
+   "groupPath": [
+    "Generative UI",
+    "Declarative",
+    "A2UI"
+   ],
+   "child": true,
+   "docPath": "generative-ui/a2ui/dynamic-schema",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    9
+   ],
+   "notes": [
+    "Issue: the generated dashboard fails A2UI validation and doesn't render."
+   ],
+   "probed": false,
+   "links": []
+  },
+  {
+   "id": "a2ui-fixed",
+   "label": "Fixed Schema A2UI",
+   "kind": "guide",
+   "group": "A2UI",
+   "groupPath": [
+    "Generative UI",
+    "Declarative",
+    "A2UI"
+   ],
+   "child": true,
+   "docPath": "generative-ui/a2ui/fixed-schema",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "probed": false,
+   "links": [
+    {
+     "clip": "MASTRA-react-34-A2UIFixedSchema",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "a2ui-styling",
+   "label": "a2ui-styling",
+   "kind": "guide",
+   "group": "Other pages",
+   "groupPath": [],
+   "child": false,
+   "docPath": "generative-ui/a2ui/styling",
+   "reachable": "in-content",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "probed": false,
+   "links": [
+    {
+     "clip": "MASTRA-react-35-A2UIStyling",
+     "loom": null
+    }
+   ],
+   "linkedFrom": "generative-ui/a2ui"
+  },
+  {
+   "id": "a2ui-advanced",
+   "label": "a2ui-advanced",
+   "kind": "guide",
+   "group": "Other pages",
+   "groupPath": [],
+   "child": false,
+   "docPath": "generative-ui/a2ui/advanced",
+   "reachable": "in-content",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "probed": false,
+   "links": [
+    {
+     "clip": "MASTRA-react-36-A2UIAdvanced",
+     "loom": null
+    }
+   ],
+   "linkedFrom": "generative-ui/a2ui/fixed-schema"
+  },
+  {
+   "id": "json-render",
+   "label": "JSON Render",
+   "kind": "guide",
+   "group": "Declarative",
+   "groupPath": [
+    "Generative UI",
+    "Declarative"
+   ],
+   "child": true,
+   "docPath": "generative-ui/json-render",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "notes": [
+    "Note: the page says \"Not available for Mastra yet\"."
+   ],
+   "probed": false,
+   "links": []
+  },
+  {
+   "id": "hashbrown",
+   "label": "Hashbrown",
+   "kind": "guide",
+   "group": "Declarative",
+   "groupPath": [
+    "Generative UI",
+    "Declarative"
+   ],
+   "child": true,
+   "docPath": "generative-ui/hashbrown",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "notes": [
+    "Note: the page says \"Not available for Mastra yet\"."
+   ],
+   "probed": false,
+   "links": []
+  },
+  {
+   "id": "mcp-apps",
+   "label": "MCP Apps",
+   "kind": "guide",
+   "group": "Open-ended",
+   "groupPath": [
+    "Generative UI",
+    "Open-ended"
+   ],
+   "child": true,
+   "docPath": "generative-ui/mcp-apps",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "probed": false,
+   "links": [
+    {
+     "clip": "MASTRA-react-37-McpApps",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "open-generative-ui",
+   "label": "Open Generative UI",
+   "kind": "guide",
+   "group": "Open-ended",
+   "groupPath": [
+    "Generative UI",
+    "Open-ended"
+   ],
+   "child": true,
+   "docPath": "generative-ui/open-generative-ui",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "probed": false,
+   "links": [
+    {
+     "clip": "MASTRA-react-38-OpenGenerativeUI",
+     "loom": null
+    },
+    {
+     "clip": "MASTRA-react-39-OpenGenerativeUIAdvanced",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "shared-state",
+   "label": "Shared State",
+   "kind": "guide",
+   "group": "Shared state",
+   "groupPath": [
+    "Interactivity",
+    "Shared state"
+   ],
+   "child": true,
+   "docPath": "shared-state",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "probed": false,
+   "links": [
+    {
+     "clip": "MASTRA-react-40-SharedState",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "rendering-in-app",
+   "label": "Render agent state in your app",
+   "kind": "guide",
+   "group": "Shared state",
+   "groupPath": [
+    "Interactivity",
+    "Shared state"
+   ],
+   "child": true,
+   "docPath": "shared-state/rendering-in-app",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "probed": false,
+   "links": [
+    {
+     "clip": "MASTRA-react-41-RenderingInApp",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "state-streaming",
+   "label": "State Streaming",
+   "kind": "guide",
+   "group": "Shared state",
+   "groupPath": [
+    "Interactivity",
+    "Shared state"
+   ],
+   "child": true,
+   "docPath": "shared-state/streaming",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "probed": false,
+   "links": [
+    {
+     "clip": "MASTRA-react-42-StateStreaming",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "agent-readonly",
+   "label": "Agent Read-Only Context",
+   "kind": "guide",
+   "group": "Shared state",
+   "groupPath": [
+    "Interactivity",
+    "Shared state"
+   ],
+   "child": true,
+   "docPath": "shared-state/agent-readonly",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "probed": false,
+   "links": [
+    {
+     "clip": "MASTRA-react-43-AgentReadonly",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "human-in-the-loop",
+   "label": "HITL Overview",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "groupPath": [
+    "Interactivity",
+    "Human-in-the-loop"
+   ],
+   "child": true,
+   "docPath": "human-in-the-loop",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "probed": false,
+   "links": [
+    {
+     "clip": "MASTRA-react-44-HumanInTheLoop",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "use-interrupt",
+   "label": "Pausing the Agent for Input",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "groupPath": [
+    "Interactivity",
+    "Human-in-the-loop"
+   ],
+   "child": true,
+   "docPath": "human-in-the-loop/useInterrupt",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "probed": false,
+   "links": [
+    {
+     "clip": "MASTRA-react-45-UseInterrupt",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "headless-interrupts",
+   "label": "Headless Interrupts",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "groupPath": [
+    "Interactivity",
+    "Human-in-the-loop"
+   ],
+   "child": true,
+   "docPath": "human-in-the-loop/headless",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "probed": false,
+   "links": [
+    {
+     "clip": "MASTRA-react-46-HeadlessInterrupts",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "governed-actions",
+   "label": "Governed Action Approval UI",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "groupPath": [
+    "Interactivity",
+    "Human-in-the-loop"
+   ],
+   "child": true,
+   "docPath": "human-in-the-loop/governed-actions",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    10
+   ],
+   "notes": [
+    "Issue: interrupt agent only in LangGraph Python; the card can't read Mastra's suspend payload."
+   ],
+   "probed": false,
+   "links": []
+  },
+  {
+   "id": "webmcp",
+   "label": "WebMCP",
+   "kind": "guide",
+   "group": "Interactivity",
+   "groupPath": [
+    "Interactivity"
+   ],
+   "child": false,
+   "docPath": "webmcp",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "probed": false,
+   "links": [
+    {
+     "clip": "MASTRA-react-48-WebMCP",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "threads-import",
+   "label": "Add to Existing Threads",
+   "kind": "guide",
+   "group": "AG-UI Streams",
+   "groupPath": [
+    "Agent capabilities",
+    "Mastra",
+    "AG-UI Streams"
+   ],
+   "child": true,
+   "docPath": "threads-import",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [
+    "Note: needs a CopilotKit Intelligence key (CPK_INTELLIGENCE_API_KEY)."
+   ],
+   "probed": false,
+   "links": [
+    {
+     "clip": "MASTRA-react-49-ThreadsImport",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "background-tasks",
+   "label": "Background Tasks",
+   "kind": "guide",
+   "group": "Mastra",
+   "groupPath": [
+    "Agent capabilities",
+    "Mastra"
+   ],
+   "child": true,
+   "docPath": "background-tasks",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    11
+   ],
+   "notes": [
+    "Issue: no background worker setup given, the activity card stays on Working."
+   ],
+   "probed": false,
+   "links": []
+  },
+  {
+   "id": "subagents",
+   "label": "Sub-agents",
+   "kind": "guide",
+   "group": "Agent capabilities",
+   "groupPath": [
+    "Agent capabilities"
+   ],
+   "child": false,
+   "docPath": "multi-agent/subagents",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    12
+   ],
+   "notes": [
+    "Issue: built as documented, the delegation log stays empty."
+   ],
+   "probed": false,
+   "links": []
+  },
+  {
+   "id": "inspector",
+   "label": "Inspector",
+   "kind": "guide",
+   "group": "Debugging",
+   "groupPath": [
+    "Backend",
+    "Debugging"
+   ],
+   "child": true,
+   "docPath": "inspector",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "notes": [],
+   "probed": false,
+   "links": [],
+   "excluded": "Backend section of the docs sidebar: out of scope (QA-RULES §9)"
+  },
+  {
+   "id": "vs-code-extension",
+   "label": "VS Code Extension",
+   "kind": "guide",
+   "group": "Debugging",
+   "groupPath": [
+    "Backend",
+    "Debugging"
+   ],
+   "child": true,
+   "docPath": "vs-code-extension",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "notes": [],
+   "probed": false,
+   "links": [],
+   "excluded": "Backend section of the docs sidebar: out of scope (QA-RULES §9)"
+  },
+  {
+   "id": "auth",
+   "label": "Authentication",
+   "kind": "guide",
+   "group": "Runtime",
+   "groupPath": [
+    "Backend",
+    "Runtime"
+   ],
+   "child": true,
+   "docPath": "auth",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "notes": [],
+   "probed": false,
+   "links": [],
+   "excluded": "Backend section of the docs sidebar: out of scope (QA-RULES §9)"
+  }
+ ]
+}
