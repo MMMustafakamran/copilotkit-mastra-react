@@ -19,16 +19,12 @@ Every clip is watched by a person before it is uploaded. Never review, score or 
 ## This harness
 
 - Ports (never 3000 / 8000):
-  - **3210**: frontend (Next.js; Copilot Runtime at /api/copilotkit)
-  - **8211**: quickstart agent (backend/main.py)
-  - **8212**: page agents group A: chat, look and feel, threads, frontend tools
-  - **8213**: page agents group B: generative UI
-  - **8214**: page agents group C: shared state, HITL, WebMCP, sub-agents
+  - **3210**: frontend (Next.js; guide pages' Mastra agents embedded via getLocalAgents; Copilot Runtimes at /api/copilotkit*, quickstart at /api/copilotkit-quickstart)
+  - **8211**: quickstart agent (backend/, the doc's Mastra project, `PORT=8211 npx mastra dev`)
 - Keys: `OPENAI_API_KEY`, `CPK_INTELLIGENCE_API_KEY`. Names in `.env.example`; values in gitignored env files locally and GitHub secrets in CI. Never print or commit them.
-- Guide pages' agent names are registered in `frontend/harness/agents-{a,b,c}.ts` (no doc step registers them).
-- Env files: `backend/.env` (`OPENAI_API_KEY`), `frontend/.env.local` (`AGENT_URL`).
-- `npm run dev` never type-checks: TS errors are build-only findings.
-- The doc's port 8000 is overridden with `--port` and its own `AGENT_URL`.
+- The quickstart's Mastra server runs on 8211 via mastra's own PORT variable; the frontend reaches it through the doc's MASTRA_BASE_URL.
+- Env files: backend/.env (OPENAI_API_KEY), frontend/.env (OPENAI_API_KEY, CPK_INTELLIGENCE_API_KEY, MASTRA_BASE_URL, MCP_SERVER_URL).
+- Showcase demo pages live at /demos/<id>; snippet-only pages' agents in frontend/src/mastra/harness-{a,b}.ts.
 - Start everything: `bash start-all.sh`. Recorder: `autorecorder/` (`npm run record -- --pages=<id>`, `doctor`); `autorecorder/core/` is generated, never edited here.
 - `assignment.json` is the single record per page: status, findings, and for a working page its clip.
 

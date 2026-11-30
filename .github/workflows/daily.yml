@@ -95,7 +95,7 @@ jobs:
         if: ${{ !inputs.use_lockfile }}
         env:
           UV_PYTHON_DOWNLOADS: never
-        run: node .qa/tools/versions.mjs --npm=frontend --uv=backend --out=plan-out || echo "::warning::versions step crashed; shards install the committed lockfiles"
+        run: node .qa/tools/versions.mjs --npm=frontend,backend --uv= --out=plan-out || echo "::warning::versions step crashed; shards install the committed lockfiles"
       - name: Restore page durations from earlier runs (shard balancing)
         uses: actions/cache/restore@v4
         with:
@@ -299,6 +299,7 @@ jobs:
           cache: npm
           cache-dependency-path: |
             frontend/package-lock.json
+            backend/package-lock.json
             autorecorder/package-lock.json
 
       # uv from PyPI: astral-sh/setup-uv kept failing on runners (504 on the release lookup,
@@ -313,10 +314,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13'
-      - name: Sync backend (uv, runner Python 3.13; doc says 3.10+)
-        env:
-          UV_PYTHON_DOWNLOADS: never
-        run: cd backend && uv sync --python "$(command -v python3.13 || command -v python3)"
 
       - name: Cache node_modules + Playwright browser
         id: nm-cache
@@ -324,14 +321,15 @@ jobs:
         with:
           path: |
             frontend/node_modules
+            backend/node_modules
             autorecorder/node_modules
             ~/.cache/ms-playwright
-          key: nm-${{ runner.os }}-node22-v1-${{ hashFiles('frontend/package-lock.json', 'autorecorder/package-lock.json') }}
+          key: nm-${{ runner.os }}-node22-v1-${{ hashFiles('frontend/package-lock.json', 'backend/package-lock.json', 'autorecorder/package-lock.json') }}
       - name: Install dependencies
         timeout-minutes: 20
         run: |
           set -euo pipefail
-          for d in frontend autorecorder; do
+          for d in frontend backend autorecorder; do
             if [ "${{ steps.nm-cache.outputs.cache-hit }}" = "true" ] && [ -d "$d/node_modules" ]; then echo "$d: node_modules from cache"; continue; fi
             if [ -f "$d/package-lock.json" ]; then npm ci --prefix "$d" --no-audit --no-fund
             else npm install --prefix "$d" --no-audit --no-fund; fi
@@ -362,7 +360,7 @@ jobs:
           set -euo pipefail
           mkdir -p logs
           nohup bash start-all.sh > logs/start-all.log 2>&1 &
-          for hp in 8211/agent/health 8212/docs 8213/docs 8214/docs 3210/; do
+          for hp in 8211/api/agents 3210/; do
             port=${hp%%/*}; path=/${hp#*/}
             ok=
             tries=120; case "$port" in 8???) tries=48 ;; esac   # a dead backend costs 4 min, not 10
@@ -456,6 +454,7 @@ jobs:
           cache: npm
           cache-dependency-path: |
             frontend/package-lock.json
+            backend/package-lock.json
             autorecorder/package-lock.json
 
       # uv from PyPI: astral-sh/setup-uv kept failing on runners (504 on the release lookup,
@@ -470,10 +469,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13'
-      - name: Sync backend (uv, runner Python 3.13; doc says 3.10+)
-        env:
-          UV_PYTHON_DOWNLOADS: never
-        run: cd backend && uv sync --python "$(command -v python3.13 || command -v python3)"
 
       - name: Cache node_modules + Playwright browser
         id: nm-cache
@@ -481,14 +476,15 @@ jobs:
         with:
           path: |
             frontend/node_modules
+            backend/node_modules
             autorecorder/node_modules
             ~/.cache/ms-playwright
-          key: nm-${{ runner.os }}-node22-v1-${{ hashFiles('frontend/package-lock.json', 'autorecorder/package-lock.json') }}
+          key: nm-${{ runner.os }}-node22-v1-${{ hashFiles('frontend/package-lock.json', 'backend/package-lock.json', 'autorecorder/package-lock.json') }}
       - name: Install dependencies
         timeout-minutes: 20
         run: |
           set -euo pipefail
-          for d in frontend autorecorder; do
+          for d in frontend backend autorecorder; do
             if [ "${{ steps.nm-cache.outputs.cache-hit }}" = "true" ] && [ -d "$d/node_modules" ]; then echo "$d: node_modules from cache"; continue; fi
             if [ -f "$d/package-lock.json" ]; then npm ci --prefix "$d" --no-audit --no-fund
             else npm install --prefix "$d" --no-audit --no-fund; fi
@@ -519,7 +515,7 @@ jobs:
           set -euo pipefail
           mkdir -p logs
           nohup bash start-all.sh > logs/start-all.log 2>&1 &
-          for hp in 8211/agent/health 8212/docs 8213/docs 8214/docs 3210/; do
+          for hp in 8211/api/agents 3210/; do
             port=${hp%%/*}; path=/${hp#*/}
             ok=
             tries=120; case "$port" in 8???) tries=48 ;; esac   # a dead backend costs 4 min, not 10
@@ -627,6 +623,7 @@ jobs:
           cache: npm
           cache-dependency-path: |
             frontend/package-lock.json
+            backend/package-lock.json
             autorecorder/package-lock.json
 
       # uv from PyPI: astral-sh/setup-uv kept failing on runners (504 on the release lookup,
@@ -641,10 +638,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13'
-      - name: Sync backend (uv, runner Python 3.13; doc says 3.10+)
-        env:
-          UV_PYTHON_DOWNLOADS: never
-        run: cd backend && uv sync --python "$(command -v python3.13 || command -v python3)"
 
       - name: Cache node_modules + Playwright browser
         id: nm-cache
@@ -652,14 +645,15 @@ jobs:
         with:
           path: |
             frontend/node_modules
+            backend/node_modules
             autorecorder/node_modules
             ~/.cache/ms-playwright
-          key: nm-${{ runner.os }}-node22-v1-${{ hashFiles('frontend/package-lock.json', 'autorecorder/package-lock.json') }}
+          key: nm-${{ runner.os }}-node22-v1-${{ hashFiles('frontend/package-lock.json', 'backend/package-lock.json', 'autorecorder/package-lock.json') }}
       - name: Install dependencies
         timeout-minutes: 20
         run: |
           set -euo pipefail
-          for d in frontend autorecorder; do
+          for d in frontend backend autorecorder; do
             if [ "${{ steps.nm-cache.outputs.cache-hit }}" = "true" ] && [ -d "$d/node_modules" ]; then echo "$d: node_modules from cache"; continue; fi
             if [ -f "$d/package-lock.json" ]; then npm ci --prefix "$d" --no-audit --no-fund
             else npm install --prefix "$d" --no-audit --no-fund; fi
@@ -690,7 +684,7 @@ jobs:
           set -euo pipefail
           mkdir -p logs
           nohup bash start-all.sh > logs/start-all.log 2>&1 &
-          for hp in 8211/agent/health 8212/docs 8213/docs 8214/docs 3210/; do
+          for hp in 8211/api/agents 3210/; do
             port=${hp%%/*}; path=/${hp#*/}
             ok=
             tries=120; case "$port" in 8???) tries=48 ;; esac   # a dead backend costs 4 min, not 10
